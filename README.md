@@ -1,7 +1,5 @@
 # FE UI skills catalogue
 
-A personal index of the seven sources in the **FE UI SKILLS** Chrome tab group, captured 29 December 2026. This is a catalogue of saved sources, not evidence that every listed skill is installed or routinely used. Original tabs remain in Chrome.
-
 | Source | Best for | Install / source |
 | --- | --- | --- |
 | [Interfaces skills](https://interfaces.dev/skills) | UI fundamentals, layout, accessibility, review and workflows | `npx skills add jakubkrehel/skills` · [GitHub](https://github.com/jakubkrehel/skills) |
